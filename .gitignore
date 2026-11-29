@@ -1,0 +1,6 @@
+﻿*.csv
+TAB_SIA/
+TAB415/
+base-territorial/
+.sf/
+__pycache__/
